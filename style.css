@@ -1,5 +1,8 @@
-* { 
-  box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 body {
   font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -11,7 +14,10 @@ body {
 
 #map {
   position: fixed;
-  inset: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   z-index: 1;
 }
 
@@ -21,16 +27,16 @@ body {
   left: 14px;
   right: 374px;
   z-index: 1000;
-  background: rgba(255,255,255,.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(203,213,225,.9);
+  border: 1px solid rgba(203, 213, 225, 0.9);
   border-left: 5px solid #7c3aed;
   border-radius: 12px;
   padding: 12px 18px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 8px 24px rgba(15,23,42,.12);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
 }
 
 .brand-title-row {
@@ -44,7 +50,7 @@ body {
   height: 10px;
   border-radius: 50%;
   background: #7c3aed;
-  box-shadow: 0 0 8px rgba(124,58,237,.7);
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.7);
 }
 
 .brand-block h1 {
@@ -54,7 +60,7 @@ body {
 }
 
 .brand-block p {
-  font-size: .76rem;
+  font-size: 0.76rem;
   color: #475569;
   margin-top: 2px;
 }
@@ -70,7 +76,7 @@ body {
   border: 1px solid #cbd5e1;
   padding: 4px 9px;
   border-radius: 6px;
-  font-size: .72rem;
+  font-size: 0.72rem;
   font-weight: 700;
 }
 
@@ -81,20 +87,20 @@ body {
   bottom: 14px;
   width: 346px;
   z-index: 1000;
-  background: rgba(255,255,255,.94);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(14px);
-  border: 1px solid rgba(203,213,225,.9);
+  border: 1px solid rgba(203, 213, 225, 0.9);
   border-radius: 14px;
   padding: 14px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 11px;
-  box-shadow: 0 10px 30px rgba(15,23,42,.16);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
 }
 
 .glass-card {
-  background: #fff;
+  background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
   padding: 12px;
@@ -105,28 +111,28 @@ body {
 }
 
 .glass-card h2 {
-  font-size: .74rem;
+  font-size: 0.74rem;
   text-transform: uppercase;
-  letter-spacing: .06em;
+  letter-spacing: 0.06em;
   color: #64748b;
   margin-bottom: 7px;
 }
 
 .cmd-title {
-  font-size: .9rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #0f172a;
 }
 
 .cmd-coords {
-  font-size: .74rem;
+  font-size: 0.74rem;
   font-family: monospace;
   color: #7c3aed;
   margin: 3px 0;
 }
 
 .cmd-sub {
-  font-size: .75rem;
+  font-size: 0.75rem;
   color: #475569;
   margin-bottom: 9px;
 }
@@ -135,10 +141,10 @@ body {
   width: 100%;
   padding: 8px 12px;
   background: #0f172a;
-  color: #fff;
+  color: #ffffff;
   border: none;
   border-radius: 7px;
-  font-size: .8rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
 }
@@ -151,7 +157,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: .83rem;
+  font-size: 0.83rem;
   margin-bottom: 9px;
 }
 
@@ -170,7 +176,7 @@ body {
 
 .select-wrap label {
   display: block;
-  font-size: .75rem;
+  font-size: 0.75rem;
   color: #64748b;
   margin-bottom: 4px;
 }
@@ -181,16 +187,41 @@ body {
   border-radius: 6px;
   border: 1px solid #cbd5e1;
   background: #f8fafc;
-  font-size: .8rem;
+  font-size: 0.8rem;
   color: #0f172a;
 }
 
+/* DOWNLOAD BUTTONS - ADDED */
+.download-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-download {
+  width: 100%;
+  padding: 9px 12px;
+  background: #7c3aed;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-download:hover {
+  background: #5b21b6;
+}
+
+/* Minimalist Translucent Legend Swatches */
 .legend-grid {
   list-style: none;
   display: flex;
   flex-direction: column;
   gap: 7px;
-  font-size: .79rem;
+  font-size: 0.79rem;
 }
 
 .legend-grid li {
@@ -211,39 +242,40 @@ body {
 .min-circle {
   border-radius: 50%;
   border: 2.5px solid #0284c7;
-  background: rgba(2,132,199,.22);
+  background: rgba(2, 132, 199, 0.22);
 }
 
-.min-triangle {
-  width: 0;
-  height: 0;
-  border-left: 9px solid transparent;
-  border-right: 9px solid transparent;
-  border-bottom: 17px solid #d97706;
+.min-diamond {
+  width: 14px;
+  height: 14px;
+  margin: 0 2px;
+  border: 2.5px solid #d97706;
+  background: rgba(217, 119, 6, 0.22);
+  transform: rotate(45deg);
 }
 
 .min-square {
   border-radius: 4px;
   border: 2.5px solid #059669;
-  background: rgba(5,150,105,.22);
+  background: rgba(5, 150, 105, 0.22);
 }
 
 .min-hub {
   border-radius: 50%;
   border: 2.5px solid #059669;
-  background: rgba(5,150,105,.28);
-  box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px #059669;
+  background: rgba(5, 150, 105, 0.28);
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px #059669;
 }
 
+/* Both Municipal Compound Buildings use Violet (#7c3aed) */
 .min-cmd-new {
   border-radius: 50%;
   border: 2.5px solid #7c3aed;
-  background: rgba(124,58,237,.25);
-  box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px #7c3aed;
+  background: rgba(124, 58, 237, 0.25);
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px #7c3aed;
 }
 
-.min-cmd-new::after,
-.min-cmd-old::after {
+.min-cmd-new::after {
   content: "";
   width: 5px;
   height: 5px;
@@ -254,7 +286,15 @@ body {
 .min-cmd-old {
   border-radius: 50%;
   border: 2.5px solid #7c3aed;
-  background: rgba(124,58,237,.2);
+  background: rgba(124, 58, 237, 0.20);
+}
+
+.min-cmd-old::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #7c3aed;
 }
 
 .risk-bar {
@@ -268,9 +308,9 @@ body {
 .r-tag {
   padding: 2px 7px;
   border-radius: 4px;
-  font-size: .7rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  color: #fff;
+  color: #ffffff;
 }
 
 .r-high { background: #dc2626; }
@@ -293,7 +333,7 @@ body {
   border: 1px solid #e2e8f0;
   border-left: 4px solid #64748b;
   border-radius: 6px;
-  font-size: .79rem;
+  font-size: 0.79rem;
   cursor: pointer;
 }
 
@@ -304,12 +344,12 @@ body {
 .dir-list li small {
   display: block;
   color: #64748b;
-  font-size: .71rem;
+  font-size: 0.71rem;
   margin-top: 2px;
 }
 
 .drawer-footer {
-  font-size: .7rem;
+  font-size: 0.7rem;
   color: #64748b;
   display: flex;
   flex-direction: column;
@@ -318,46 +358,13 @@ body {
   padding-top: 4px;
 }
 
-.download-section {
-  margin-top: 10px;
-  padding-top: 10px;
-  border-top: 1px solid #e2e8f0;
-  text-align: center;
-}
-
-.download-label {
-  display: block;
-  font-size: .72rem;
-  color: #64748b;
-  margin-bottom: 5px;
-}
-
-.download-links {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  font-size: .75rem;
-  font-weight: 700;
-}
-
-.download-links a {
-  color: #0284c7;
-  text-decoration: none;
-  transition: color .2s ease;
-}
-
-.download-links a:hover {
-  color: #7c3aed;
-  text-decoration: underline;
-}
-
+/* Minimalist Translucent Map Markers */
 .min-pin {
   display: flex;
   align-items: center;
   justify-content: center;
   backdrop-filter: blur(2px);
-  transition: transform .15s ease, background-color .15s ease;
+  transition: transform 0.15s ease, background-color 0.15s ease;
 }
 
 .min-pin:hover {
@@ -369,8 +376,12 @@ body {
 }
 
 .pin-landslide {
-  clip-path: polygon(50% 0, 0 100%, 100% 100%);
-  border-radius: 2px;
+  transform: rotate(45deg);
+  border-radius: 3px;
+}
+
+.pin-landslide:hover {
+  transform: rotate(45deg) scale(1.22);
 }
 
 .pin-evac {
@@ -402,21 +413,21 @@ body {
   display: inline-block;
   padding: 2px 7px;
   border-radius: 4px;
-  color: #fff;
-  font-size: .69rem;
+  color: #ffffff;
+  font-size: 0.69rem;
   font-weight: 700;
   text-transform: uppercase;
 }
 
 .popup-box h3 {
-  font-size: .93rem;
+  font-size: 0.93rem;
   margin: 5px 0;
   padding-bottom: 4px;
   border-bottom: 1px solid #e2e8f0;
 }
 
 .popup-box p {
-  font-size: .79rem;
+  font-size: 0.79rem;
   margin: 4px 0;
   line-height: 1.38;
   color: #334155;
@@ -429,7 +440,7 @@ body {
   border-left: 3px solid #059669;
   border-radius: 4px;
   color: #065f46;
-  font-size: .77rem;
+  font-size: 0.77rem;
 }
 
 .leaflet-top.leaflet-left {
